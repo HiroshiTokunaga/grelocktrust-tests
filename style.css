@@ -315,3 +315,14 @@ details p { padding: 0 0 22px; margin: 0; }
   .btn { width: 100%; text-align: center; }
   .switch { grid-template-columns: 1fr; }
 }
+
+/* Agreement box above the paid calendars */
+.agree {
+  display: flex; gap: 12px; align-items: flex-start;
+  margin: 24px 0 8px; padding: 16px 18px;
+  background: var(--paper); border: 1px solid var(--line); border-radius: 10px;
+  font-size: 15px; line-height: 1.55; color: var(--body); cursor: pointer;
+}
+.agree input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--ink); cursor: pointer; }
+.agree-hint { margin: 0 0 12px; font-size: 15px; color: var(--gold-text); font-weight: 500; }
+.calendar.is-locked { opacity: .35; pointer-events: none; filter: grayscale(1); transition: opacity .2s; }
