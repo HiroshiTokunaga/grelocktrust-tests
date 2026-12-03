@@ -122,20 +122,6 @@
   });
   choose('welcome');
 
-  /* Paid calendars stay locked until the visitor ticks the agreement box */
-  document.querySelectorAll('[data-agree]').forEach(function (box) {
-    var kind = box.getAttribute('data-agree');
-    var cal = document.querySelector('[data-calendar="' + kind + '"]');
-    var hint = document.querySelector('[data-agree-hint="' + kind + '"]');
-    function update() {
-      cal.classList.toggle('is-locked', !box.checked);
-      if (box.checked) cal.removeAttribute('inert'); else cal.setAttribute('inert', '');
-      hint.hidden = box.checked;
-    }
-    box.addEventListener('change', update);
-    update();
-  });
-
   /* Gift: if there is no gift link, show the email line instead of the refund note */
   if (!links.gift) {
     document.querySelector('.gift-fallback').hidden = false;

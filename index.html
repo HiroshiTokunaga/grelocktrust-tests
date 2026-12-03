@@ -11,9 +11,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=17">
 <script src="config.js?v=15"></script>
-<script src="main.js?v=15" defer></script>
+<script src="main.js?v=17" defer></script>
 </head>
 <body>
 
@@ -85,6 +85,7 @@
         </div>
         <div class="panel is-off" role="tabpanel" id="panel-full" aria-labelledby="tab-full" aria-hidden="true">
           <p class="panel-note">You pay securely when you book. If the session wasn't worth it to you, we'll refund the full $200.</p>
+          <p class="terms-line">By booking, you agree to our <a href="terms.html">Service Agreement &amp; General Release</a>.</p>
           <div class="outcomes">
             <h3>After the Digital Safety Session, you will:</h3>
             <ul>
@@ -96,12 +97,7 @@
               <li>Have a one-page summary of what you learned and the changes you chose to make</li>
             </ul>
           </div>
-          <label class="agree">
-            <input type="checkbox" data-agree="full">
-            <span>I agree to a Service Agreement &amp; General Release. I understand that my session is educational guidance only, that I make all changes to my own devices, and that I am responsible for backing up my data first. I accept the risks of changing device settings, including data loss, account lockout, and features not working as expected. To the extent permitted by law, I release Greylock Trust LLC from liability for any loss or damage related to my session, and I agree that Greylock Trust LLC's total liability will not exceed the amount I paid. Greylock Trust LLC is not affiliated with Apple, Google, Samsung, Microsoft, or any carrier. I am 18 or older.</span>
-          </label>
-          <p class="agree-hint" data-agree-hint="full">Please tick the box above to choose a time.</p>
-          <div class="calendar is-locked" data-calendar="full" inert></div>
+          <div class="calendar" data-calendar="full"></div>
         </div>
       </div>
 
@@ -124,14 +120,9 @@
         <li><strong>We call them before the session</strong> to introduce ourselves, explain what the session is about, and make sure they agree to do it. If the time doesn't suit them, we'll find a better one together.</li>
       </ol>
       <p class="gift-note">If they'd rather not go ahead, we'll refund you in full.</p>
+      <p class="terms-line">By booking, you agree to our <a href="terms.html">Service Agreement &amp; General Release</a>.</p>
       <p class="gift-fallback" hidden>To book a gift, <span class="help-email">write to us</span> and we'll set it up with you.</p>
-
-      <label class="agree">
-        <input type="checkbox" data-agree="gift">
-        <span>I agree to a Service Agreement &amp; General Release. I understand that my session is educational guidance only, that I make all changes to my own devices, and that I am responsible for backing up my data first. I accept the risks of changing device settings, including data loss, account lockout, and features not working as expected. To the extent permitted by law, I release Greylock Trust LLC from liability for any loss or damage related to my session, and I agree that Greylock Trust LLC's total liability will not exceed the amount I paid. Greylock Trust LLC is not affiliated with Apple, Google, Samsung, Microsoft, or any carrier. I am 18 or older.</span>
-      </label>
-      <p class="agree-hint" data-agree-hint="gift">Please tick the box above to choose a time.</p>
-      <div class="calendar is-locked" id="giftPanel" data-calendar="gift" inert></div>
+      <div class="calendar" id="giftPanel" data-calendar="gift"></div>
 
       <div class="booked" id="giftBooked" hidden role="status">
         <h3>Thank you for your gift.</h3>
@@ -203,6 +194,7 @@
   <div class="wrap foot-inner">
     <p>Greylock <span class="brand-accent">Trust</span></p>
     <p id="footEmail"></p>
+    <p><a href="terms.html">Service Agreement</a></p>
   </div>
 </footer>
 
