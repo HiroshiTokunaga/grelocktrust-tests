@@ -10,7 +10,7 @@ window.GREYLOCK_CONFIG = {
     // Free 20-minute Welcome Session (shown first)
     welcome: "https://calendly.com/team-greylocktrust/greylock-trust-welcome-session",
     // Paid 90-minute Digital Safety Session ($200)
-    full: "https://calendly.com/team-greylocktrust/greylock-trust-digital-safety-session-clone",
+    full: "https://calendly.com/team-greylocktrust/greylock-trust-digital-safety-session",
     // Paid session booked by someone for a loved one ($200)
     gift: "https://calendly.com/team-greylocktrust/gift-a-session"
   },
