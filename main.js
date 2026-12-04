@@ -120,7 +120,13 @@
       if (next) { e.preventDefault(); choose(next.getAttribute('data-session'), true); }
     });
   });
-  choose('welcome');
+  /* Share links (/welcome, /digital-safety, /loved-one) arrive as ?session=... */
+  var asked = new URLSearchParams(location.search).get('session');
+  choose(asked === 'full' ? 'full' : 'welcome');
+  if (asked === 'welcome' || asked === 'full' || asked === 'gift') {
+    var spot = document.getElementById(asked === 'gift' ? 'gift' : 'book');
+    window.addEventListener('load', function () { spot.scrollIntoView(); });
+  }
 
   /* Gift: if there is no gift link, show the email line instead of the refund note */
   if (!links.gift) {

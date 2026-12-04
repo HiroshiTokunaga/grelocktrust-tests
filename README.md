@@ -8,6 +8,20 @@ A one-page website where clients book one of three Calendly events: a free 20-mi
 - Booking: a two-option switch between the Welcome Session (selected first) and the Digital Safety Session. Each shows its own steps and its own inline calendar.
 - Gift: a card below the booking section. Its button opens the gift calendar in a pop-up.
 
+## Share links
+
+Each of these opens the main page on the right session, so it can be sent on its own:
+
+- `/welcome/`: the free Welcome Session
+- `/digital-safety/`: the $200 Digital Safety Session
+- `/loved-one/`: a session for a loved one
+
+Each is a folder with a small `index.html` that forwards to the main page (`?session=welcome`, `full` or `gift`). They work on any host, at the domain root or in a subfolder.
+
+## Service Agreement
+
+The full terms live at `/terms/` (`terms/index.html`). Calendly's required checkbox question links to https://greylocktrust.com/terms, so keep this folder when copying the site. The old `terms.html` forwards to `/terms/`.
+
 ## Changing the settings
 
 Open `config.js`. It has three settings:
@@ -23,6 +37,8 @@ Edit, save, commit and push. GitHub Pages updates the live site in about a minut
 - `index.html`: all the page text.
 - `style.css`: the look. Body text is 20px on purpose, for older readers.
 - `main.js`: fills in the calendar, email and video from `config.js`, and shows a thank-you note after a booking.
+- `welcome/`, `digital-safety/`, `loved-one/`: share links (see above).
+- `terms/`: the Service Agreement page.
 - `images/`: the logo and the landing photo (`hero.jpg`).
 
 ## Hosting
